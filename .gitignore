@@ -1,0 +1,17 @@
+# Compiled files
+*.class
+
+# Eclipse / IntelliJ / VS Code
+bin/
+out/
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+
+# Logs
+*.log
+
+# Task data file (optional)
+tasks.txt
